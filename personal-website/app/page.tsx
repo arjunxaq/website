@@ -7,8 +7,11 @@ export default function Home() {
           <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
             Arjun 
           </h1>
-          <p>21, Computer Science Student</p>
-          <p>This is my Personal website (work in progress, come back some time later :] )</p>
+          <div>
+            <p>21, Computer Science Student</p>
+            <p>This is my Personal website (work in progress, come back some time later :] )</p>
+          </div>
+          
           
             
         </div>
